@@ -1,6 +1,6 @@
 {
- "updated_at_utc": "2026-12-19T01:47:08Z",
- "updated_at_tehran": "2026-12-19 04:47:08 (Iran Standard Time)",
+ "updated_at_utc": "2026-12-19T07:12:35Z",
+ "updated_at_tehran": "2026-12-19 10:12:35 (Iran Standard Time)",
  "summary": {
   "speedray_source_used": "zaha.php (github)",
   "speedray_zaha_error": null,
@@ -8,15 +8,15 @@
   "speedray_domains_ok": 0,
   "speedray_domains_gated": 11,
   "speedray_domains_failed": 0,
-  "speedray_main_configs": 29,
+  "speedray_main_configs": 30,
   "speedray_splash_configs": 31,
-  "speedray_unique": 60,
+  "speedray_unique": 61,
   "shah_normal_configs": 4,
   "shah_smart_configs": 1,
   "shah_unique": 1,
   "shah_source_used": "api.gem-panel.com (اصلی)",
-  "unique_total": 61,
-  "unique_uuids": 17
+  "unique_total": 62,
+  "unique_uuids": 13
  },
  "speedray": {
   "source_used": "zaha.php (github)",
@@ -26,7 +26,7 @@
     "url": "https://akhtarbuy.uk/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 693,
+    "http_ms": 476,
     "config_count": 0,
     "error": null
    },
@@ -34,7 +34,7 @@
     "url": "https://akhtarbuy.ca/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 866,
+    "http_ms": 516,
     "config_count": 0,
     "error": null
    },
@@ -42,7 +42,7 @@
     "url": "https://akhtarbuy.cc/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 712,
+    "http_ms": 505,
     "config_count": 0,
     "error": null
    },
@@ -50,7 +50,7 @@
     "url": "https://akhtarbuy.net/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 713,
+    "http_ms": 480,
     "config_count": 0,
     "error": null
    },
@@ -58,7 +58,7 @@
     "url": "https://akhtarbuy.org/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 722,
+    "http_ms": 478,
     "config_count": 0,
     "error": null
    },
@@ -66,7 +66,7 @@
     "url": "https://akhtarbuy.work/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 686,
+    "http_ms": 476,
     "config_count": 0,
     "error": null
    },
@@ -74,7 +74,7 @@
     "url": "https://tmzara.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 664,
+    "http_ms": 524,
     "config_count": 0,
     "error": null
    },
@@ -82,7 +82,7 @@
     "url": "https://akhtarbuy.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 702,
+    "http_ms": 510,
     "config_count": 0,
     "error": null
    },
@@ -90,7 +90,7 @@
     "url": "https://sirjanha.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 682,
+    "http_ms": 516,
     "config_count": 0,
     "error": null
    },
@@ -98,7 +98,7 @@
     "url": "https://piransharrudaw-events.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 404,
+    "http_ms": 299,
     "config_count": 0,
     "error": null
    },
@@ -106,73 +106,74 @@
     "url": "https://almaktoom.org/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 656,
+    "http_ms": 488,
     "config_count": 0,
     "error": null
    }
   ],
   "main_servers": [
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.218.228:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-42",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.237.124.71:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom L360",
-   "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.220:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L593",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.245.15:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L664",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.214.118:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Italy L257",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@164.90.164.60:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-34",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.68.96:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L811",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@192.46.223.170:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada L80",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@13.63.145.239:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A591",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@35.177.209.110:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A29",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.234.143:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-81",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@192.81.131.131:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L851",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@188.166.110.249:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-99",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.124.214:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L320",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.41.174:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands L806",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.111.240:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom L176",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.210.19:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-49",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.236.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L331",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.175.116:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L418",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.94.72:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-57",
    "vless://40992c2a-513e-4837-9594-23411fd42afd@172.104.143.49:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L587",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.76:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#France L496",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.138.104:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-48",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.124.84:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L73",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@68.183.0.118:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-34",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@69.164.201.80:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L990",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.199.32:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L714",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@16.55.128.13:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A766",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@3.213.139.147:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A17",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.210.170:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L345",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.65.12:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-97",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@192.46.236.196:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L90",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@18.119.108.114:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A138",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@16.171.224.30:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A594",
    "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@3.96.127.112:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A579",
-   "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.161:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@15.222.202.117:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A121",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@209.97.134.158:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-72",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.252.239:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L894",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@168.144.175.150:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-86",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@85.90.245.240:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L494",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.63.134:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-68",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@13.48.77.0:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A548",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.26.157:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-26",
-   "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@34.245.156.66:44181?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=&mode=auto&path=%2Fcpanel%2Floga%2Fapi%2Fkey%3D88885sef65se6fsef&security=tls&sni=&type=xhttp&x_padding_bytes=100-1000#Ireland",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@63.184.93.180:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany A233",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.205.64:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L365",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.163.238:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-19",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.158.160:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-14"
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.145.200:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-9",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@64.227.69.228:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-39",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.28.139:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-76",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.6:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L775",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@96.126.126.197:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L992",
+   "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#France 998"
   ],
   "splash_servers": [
-   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@172.105.157.123:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.171.77.107:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99\r",
-   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.233.149.10:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-   "vless://0e46108b-fc68-4128-8487-ba2588935025@18.217.82.98:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
-   "vless://21e630e7-1947-4800-879e-0752e45a3249@172.232.193.55:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-   "vless://91098444-9012-4c17-8aa8-65cf2d407430@45.79.192.222:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@172.232.204.200:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@44.207.169.51:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
-   "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.237.104.173:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
-   "vless://4847d6dd-5c7f-459a-8799-606da5851937@51.24.146.41:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81\r",
-   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@3.148.124.108:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-   "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.239.146.129:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
-   "vless://91098444-9012-4c17-8aa8-65cf2d407430@45.79.183.101:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.239.146.132:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
+   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@51.24.108.195:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33\r",
+   "vless://0e46108b-fc68-4128-8487-ba2588935025@3.126.188.227:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44\r",
+   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@139.144.221.116:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@45.56.94.176:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@63.183.55.173:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
+   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@13.37.30.15:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@52.47.118.185:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+   "vless://21e630e7-1947-4800-879e-0752e45a3249@172.235.138.103:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
+   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@3.70.161.76:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@98.89.13.72:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+   "vless://0e46108b-fc68-4128-8487-ba2588935025@15.237.17.111:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@34.249.245.32:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.235.50.125:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@108.132.51.183:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
+   "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.236.230.193:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
+   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@15.175.213.14:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@35.179.132.167:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@172.234.141.22:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
+   "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.238.173.86:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
    "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@16.144.154.253:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@3.254.103.34:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@3.235.85.118:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
-   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@63.189.232.23:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-   "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@54.155.147.45:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.239.237.23:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@172.239.156.87:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@54.155.188.223:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
-   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.232.166.4:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.239.156.87:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
-   "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.232.195.184:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-   "vless://21e630e7-1947-4800-879e-0752e45a3249@172.236.254.35:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.235.147.84:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-   "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.239.146.132:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
-   "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@172.233.155.39:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85",
-   "vless://91098444-9012-4c17-8aa8-65cf2d407430@3.129.127.231:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
+   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.232.195.184:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+   "vless://91098444-9012-4c17-8aa8-65cf2d407430@35.183.65.83:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25\r",
+   "vless://0e46108b-fc68-4128-8487-ba2588935025@13.50.51.170:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.105.157.123:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@52.65.168.155:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@139.162.128.231:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@51.44.167.172:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
+   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.105.157.123:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
+   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@172.239.11.252:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+   "vless://21e630e7-1947-4800-879e-0752e45a3249@13.50.51.170:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
    "vless://a223ebdb-2098-431a-96c3-38384188c93e@156.244.16.60:443?type=tcp&path=%2F&host=zula.ir&headerType=http&security=none#Germany%20PO"
   ],
   "app_config": {
@@ -263,7 +264,7 @@
    "max_ping": "30",
    "stop_time": 120,
    "bc": "ca-app-pub-7182999367757973/4306998324",
-   "time": 41,
+   "time": 43,
    "status": "off",
    "update": "off",
    "reward": "2294529",
@@ -288,7 +289,7 @@
     "+15",
     "+12"
    ],
-   "target": "5"
+   "target": "10"
   },
   "packages": [
    "com.android.chrome",
@@ -339,7 +340,7 @@
       "+15",
       "+12"
      ],
-     "target": "5"
+     "target": "10"
     },
     "appConfig": {
      "dns_bean": {
@@ -429,7 +430,7 @@
      "max_ping": "30",
      "stop_time": 120,
      "bc": "ca-app-pub-7182999367757973/4306998324",
-     "time": 41,
+     "time": 43,
      "status": "off",
      "update": "off",
      "reward": "2294529",
@@ -481,186 +482,186 @@
     ],
     "servers": [
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.218.228:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-42"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@164.90.164.60:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-34"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.237.124.71:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom L360"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.68.96:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L811"
      },
      {
-      "config": "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@192.46.223.170:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada L80"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.220:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L593"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@13.63.145.239:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A591"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.245.15:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L664"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@35.177.209.110:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A29"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.214.118:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Italy L257"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.234.143:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-81"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@192.81.131.131:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L851"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@188.166.110.249:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-99"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.124.214:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L320"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.41.174:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands L806"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.111.240:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom L176"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.210.19:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-49"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.236.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L331"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.175.116:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L418"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.94.72:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-57"
      },
      {
       "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.104.143.49:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L587"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.76:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#France L496"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@16.55.128.13:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A766"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.138.104:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-48"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@3.213.139.147:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A17"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.124.84:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L73"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.210.170:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L345"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@68.183.0.118:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-34"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.65.12:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-97"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@69.164.201.80:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L990"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@192.46.236.196:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L90"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.199.32:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L714"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@18.119.108.114:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A138"
      },
      {
-      "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@3.96.127.112:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A579"
-     },
-     {
-      "config": "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.161:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@15.222.202.117:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A121"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@209.97.134.158:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-72"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.252.239:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L894"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@168.144.175.150:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-86"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@85.90.245.240:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L494"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.63.134:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-68"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@13.48.77.0:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A548"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.26.157:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-26"
-     },
-     {
-      "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@34.245.156.66:44181?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=&mode=auto&path=%2Fcpanel%2Floga%2Fapi%2Fkey%3D88885sef65se6fsef&security=tls&sni=&type=xhttp&x_padding_bytes=100-1000#Ireland"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@63.184.93.180:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany A233"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@16.171.224.30:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A594"
      },
      {
       "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.205.64:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L365"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.145.200:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-9"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.163.238:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-19"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@64.227.69.228:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-39"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.158.160:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-14"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.28.139:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-76"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.6:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L775"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@96.126.126.197:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L992"
+     },
+     {
+      "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#France 998"
      }
     ],
     "splash": [
      {
-      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@172.105.157.123:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88"
+      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@51.24.108.195:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33\r"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.171.77.107:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99\r"
+      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@3.126.188.227:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44\r"
      },
      {
-      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.233.149.10:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
+      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@139.144.221.116:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
      },
      {
-      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@18.217.82.98:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44"
+      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@45.56.94.176:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33"
      },
      {
-      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@172.232.193.55:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
+      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@63.183.55.173:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63"
      },
      {
-      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@45.79.192.222:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
+      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@13.37.30.15:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
      },
      {
-      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@172.232.204.200:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33"
+      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@52.47.118.185:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@44.207.169.51:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r"
+      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@172.235.138.103:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
      },
      {
-      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.237.104.173:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81"
+      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@3.70.161.76:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63"
      },
      {
-      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@51.24.146.41:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81\r"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@98.89.13.72:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r"
      },
      {
-      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@3.148.124.108:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
+      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@15.237.17.111:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44"
      },
      {
-      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.239.146.129:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@34.249.245.32:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r"
      },
      {
-      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@45.79.183.101:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
+      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.235.50.125:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.239.146.132:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@108.132.51.183:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88"
+     },
+     {
+      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.236.230.193:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
+     },
+     {
+      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@15.175.213.14:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
+     },
+     {
+      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@35.179.132.167:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
+     },
+     {
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@172.234.141.22:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88"
+     },
+     {
+      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.238.173.86:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
      },
      {
       "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@16.144.154.253:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@3.254.103.34:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
+      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.232.195.184:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@3.235.85.118:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74"
+      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@35.183.65.83:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25\r"
      },
      {
-      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@63.189.232.23:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
+      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@13.50.51.170:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44"
      },
      {
-      "config": "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@54.155.147.45:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85"
+      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.105.157.123:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.239.237.23:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@52.65.168.155:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r"
      },
      {
-      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@172.239.156.87:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63"
+      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@139.162.128.231:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@54.155.188.223:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r"
+      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@51.44.167.172:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r"
      },
      {
-      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.232.166.4:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
+      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.105.157.123:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.239.156.87:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74"
+      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@172.239.11.252:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33"
      },
      {
-      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.232.195.184:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
-     },
-     {
-      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@172.236.254.35:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
-     },
-     {
-      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.235.147.84:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
-     },
-     {
-      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.239.146.132:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81"
-     },
-     {
-      "config": "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@172.233.155.39:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85"
-     },
-     {
-      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@3.129.127.231:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
+      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@13.50.51.170:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
      },
      {
       "config": "vless://a223ebdb-2098-431a-96c3-38384188c93e@156.244.16.60:443?type=tcp&path=%2F&host=zula.ir&headerType=http&security=none#Germany%20PO"
@@ -1362,65 +1363,66 @@
   }
  },
  "all_configs": [
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.218.228:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-42",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.237.124.71:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom L360",
-  "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.220:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L593",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.245.15:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L664",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.214.118:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Italy L257",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@164.90.164.60:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-34",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.68.96:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L811",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@192.46.223.170:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada L80",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@13.63.145.239:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A591",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@35.177.209.110:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A29",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.234.143:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-81",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@192.81.131.131:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L851",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@188.166.110.249:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-99",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.124.214:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L320",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.41.174:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands L806",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.111.240:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom L176",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.210.19:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-49",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.236.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L331",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.175.116:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L418",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.94.72:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-57",
   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.104.143.49:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L587",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.76:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#France L496",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.138.104:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-48",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.124.84:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L73",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@68.183.0.118:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-34",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@69.164.201.80:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L990",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.199.32:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L714",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@16.55.128.13:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A766",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@3.213.139.147:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A17",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.210.170:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L345",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.65.12:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-97",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@192.46.236.196:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L90",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@18.119.108.114:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A138",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@16.171.224.30:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A594",
   "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@3.96.127.112:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A579",
-  "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.161:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@15.222.202.117:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A121",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@209.97.134.158:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-72",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.252.239:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L894",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@168.144.175.150:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-86",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@85.90.245.240:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L494",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.63.134:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-68",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@13.48.77.0:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A548",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.26.157:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-26",
-  "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@34.245.156.66:44181?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=&mode=auto&path=%2Fcpanel%2Floga%2Fapi%2Fkey%3D88885sef65se6fsef&security=tls&sni=&type=xhttp&x_padding_bytes=100-1000#Ireland",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@63.184.93.180:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany A233",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.205.64:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L365",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.163.238:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-19",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.158.160:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-14",
-  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@172.105.157.123:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.171.77.107:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99\r",
-  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.233.149.10:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-  "vless://0e46108b-fc68-4128-8487-ba2588935025@18.217.82.98:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
-  "vless://21e630e7-1947-4800-879e-0752e45a3249@172.232.193.55:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-  "vless://91098444-9012-4c17-8aa8-65cf2d407430@45.79.192.222:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@172.232.204.200:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@44.207.169.51:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
-  "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.237.104.173:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
-  "vless://4847d6dd-5c7f-459a-8799-606da5851937@51.24.146.41:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81\r",
-  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@3.148.124.108:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-  "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.239.146.129:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
-  "vless://91098444-9012-4c17-8aa8-65cf2d407430@45.79.183.101:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.239.146.132:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.145.200:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-9",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@64.227.69.228:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-39",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.28.139:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-76",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.6:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L775",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@96.126.126.197:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L992",
+  "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#France 998",
+  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@51.24.108.195:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33\r",
+  "vless://0e46108b-fc68-4128-8487-ba2588935025@3.126.188.227:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44\r",
+  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@139.144.221.116:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@45.56.94.176:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@63.183.55.173:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
+  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@13.37.30.15:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@52.47.118.185:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+  "vless://21e630e7-1947-4800-879e-0752e45a3249@172.235.138.103:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
+  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@3.70.161.76:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@98.89.13.72:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+  "vless://0e46108b-fc68-4128-8487-ba2588935025@15.237.17.111:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@34.249.245.32:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.235.50.125:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@108.132.51.183:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
+  "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.236.230.193:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
+  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@15.175.213.14:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@35.179.132.167:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@172.234.141.22:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
+  "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.238.173.86:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@16.144.154.253:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@3.254.103.34:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@3.235.85.118:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
-  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@63.189.232.23:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-  "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@54.155.147.45:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.239.237.23:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@172.239.156.87:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@54.155.188.223:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
-  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.232.166.4:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.239.156.87:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
-  "vless://91098444-9012-4c17-8aa8-65cf2d407430@172.232.195.184:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-  "vless://21e630e7-1947-4800-879e-0752e45a3249@172.236.254.35:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.235.147.84:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-  "vless://4847d6dd-5c7f-459a-8799-606da5851937@172.239.146.132:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
-  "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@172.233.155.39:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85",
-  "vless://91098444-9012-4c17-8aa8-65cf2d407430@3.129.127.231:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
+  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@172.232.195.184:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+  "vless://91098444-9012-4c17-8aa8-65cf2d407430@35.183.65.83:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25\r",
+  "vless://0e46108b-fc68-4128-8487-ba2588935025@13.50.51.170:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@172.105.157.123:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@52.65.168.155:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@139.162.128.231:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@51.44.167.172:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
+  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@172.105.157.123:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
+  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@172.239.11.252:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+  "vless://21e630e7-1947-4800-879e-0752e45a3249@13.50.51.170:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
   "vless://a223ebdb-2098-431a-96c3-38384188c93e@156.244.16.60:443?type=tcp&path=%2F&host=zula.ir&headerType=http&security=none#Germany%20PO",
   "vless://d6c57f30-6772-4b88-acd0-1415d31ed4fa@loxblog.com:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=53034333&spiderX=/fa98b7b6e27232a&encryption=none#SMART%20multi-vless-balanced%201"
  ],
@@ -1430,16 +1432,12 @@
   "1a3704db-970f-4faf-8031-6d06ed3fe21e",
   "21e630e7-1947-4800-879e-0752e45a3249",
   "40992c2a-513e-4837-9594-23411fd42afd",
-  "4847d6dd-5c7f-459a-8799-606da5851937",
-  "531d7ef6-838c-4747-ae3a-fc4c502423b8",
   "59906cb2-a61b-4cf3-b77b-5762ef61d2b0",
   "91098444-9012-4c17-8aa8-65cf2d407430",
   "a223ebdb-2098-431a-96c3-38384188c93e",
   "cd1edec4-1fca-445d-b33c-4129bf0d743b",
   "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
-  "d0b92962-b469-47df-845d-2488b7eea9b7",
   "d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a",
-  "d5c55b67-3495-40f2-986e-7cf756e6addf",
   "d6c57f30-6772-4b88-acd0-1415d31ed4fa",
   "f665d56a-2bb3-4e99-8bf4-b0c5d2142888"
  ]
