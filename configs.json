@@ -1,6 +1,6 @@
 {
- "updated_at_utc": "2026-12-23T22:07:31Z",
- "updated_at_tehran": "2026-12-24 01:07:31 (Iran Standard Time)",
+ "updated_at_utc": "2026-12-24T02:40:36Z",
+ "updated_at_tehran": "2026-12-24 05:40:36 (Iran Standard Time)",
  "summary": {
   "speedray_source_used": "zaha.php (github)",
   "speedray_zaha_error": null,
@@ -8,15 +8,15 @@
   "speedray_domains_ok": 0,
   "speedray_domains_gated": 11,
   "speedray_domains_failed": 0,
-  "speedray_main_configs": 29,
+  "speedray_main_configs": 26,
   "speedray_splash_configs": 31,
-  "speedray_unique": 60,
+  "speedray_unique": 57,
   "shah_normal_configs": 4,
-  "shah_smart_configs": 1,
-  "shah_unique": 1,
+  "shah_smart_configs": 3,
+  "shah_unique": 3,
   "shah_source_used": "api.gem-panel.com (اصلی)",
-  "unique_total": 61,
-  "unique_uuids": 25
+  "unique_total": 60,
+  "unique_uuids": 18
  },
  "speedray": {
   "source_used": "zaha.php (github)",
@@ -26,7 +26,7 @@
     "url": "https://akhtarbuy.uk/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 665,
+    "http_ms": 625,
     "config_count": 0,
     "error": null
    },
@@ -34,7 +34,7 @@
     "url": "https://akhtarbuy.ca/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 665,
+    "http_ms": 582,
     "config_count": 0,
     "error": null
    },
@@ -42,7 +42,7 @@
     "url": "https://akhtarbuy.cc/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 654,
+    "http_ms": 583,
     "config_count": 0,
     "error": null
    },
@@ -50,7 +50,7 @@
     "url": "https://akhtarbuy.net/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 682,
+    "http_ms": 583,
     "config_count": 0,
     "error": null
    },
@@ -58,7 +58,7 @@
     "url": "https://akhtarbuy.org/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 658,
+    "http_ms": 582,
     "config_count": 0,
     "error": null
    },
@@ -66,7 +66,7 @@
     "url": "https://akhtarbuy.work/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 813,
+    "http_ms": 581,
     "config_count": 0,
     "error": null
    },
@@ -74,7 +74,7 @@
     "url": "https://tmzara.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 645,
+    "http_ms": 580,
     "config_count": 0,
     "error": null
    },
@@ -82,7 +82,7 @@
     "url": "https://akhtarbuy.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 665,
+    "http_ms": 578,
     "config_count": 0,
     "error": null
    },
@@ -90,7 +90,7 @@
     "url": "https://sirjanha.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 674,
+    "http_ms": 578,
     "config_count": 0,
     "error": null
    },
@@ -98,7 +98,7 @@
     "url": "https://piransharrudaw-events.com/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 407,
+    "http_ms": 391,
     "config_count": 0,
     "error": null
    },
@@ -106,73 +106,70 @@
     "url": "https://almaktoom.org/v2speed.php",
     "ok": true,
     "gated": true,
-    "http_ms": 708,
+    "http_ms": 579,
     "config_count": 0,
     "error": null
    }
   ],
   "main_servers": [
-   "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.246.56:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP",
-   "vless://576e7234-470e-4fef-b094-6d1ddad49d35@aws49-1d3e.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Da6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo&security=tls&sni=aws49-1d3e.ir-learn.com&type=ws#United Kingdom 9546",
-   "vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws6.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws6.ir-learn.com&type=ws#Sweden VIP ZONE",
-   "vless://9015c509-fcfe-46b9-b417-cebac4a0273b@aws36-dec3.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&security=tls&sni=aws36-dec3.ir-learn.com&type=ws#United States 7392",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@35.182.139.32:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A62",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@64.227.41.210:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-67",
-   "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.6:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.236.42:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Netherlands TC0",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@143.110.171.245:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-66",
-   "vless://83462587-b25b-4e4d-87a7-ee1448988a1e@23.21.78.224:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Drltll99a13k00m7bheqvv96kw69ce6jxp3vtjtsmb5aai8hjvle4bqz5h5jqm9t3&security=tls&sni=aws98-e05a.ir-learn.com&type=ws#United States 2671",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@18.195.210.241:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany A339",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@137.184.54.73:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-55",
    "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@18.171.117.200:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A974",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.143.198:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-22",
-   "vless://e3824a33-2418-46b2-9e0a-2bc5eb88029b@aws33-a931.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dv04oed9stq69wgms8ddlo4pd7zd9wtsfwfozm8k90vvu2xf1goi4li62m9ed2ezt&security=tls&sni=aws33-a931.ir-learn.com&type=ws#France 2974",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.188.141:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L353",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.80.152:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-39",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.126.112:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-48",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@44.250.91.146:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A58",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@18.168.13.62:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A62",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@13.60.144.49:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A282",
    "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.116.142:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L606",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.147.214:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L25",
-   "vless://d1fbb197-1139-4b28-90a5-bbf2c43f009c@s5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=s5.ir-learn.com&path=%2Fcpanel%2Fapi%2Flogs%2Fkey%3D9989541654152f1efsf56sefsef2sefse3f&security=tls&sni=s5.ir-learn.com&type=ws#Germany COCO",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.141:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#France L231",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@13.63.148.139:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A960",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.247.87:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L303",
-   "vless://40992c2a-513e-4837-9594-23411fd42afd@100.29.191.241:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#United States A172",
-   "vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws7.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws7.ir-learn.com&type=ws#Germany VIP ZONE",
-   "vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&security=tls&sni=aws59-8a46.ir-learn.com&type=ws#Ireland 7095",
-   "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#France 998",
-   "vless://3485b061-a6ce-4e8a-b5ed-f272a69abc9e@13.43.127.179:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn&security=tls&sni=aws85-91fd.ir-learn.com&type=ws#United Kingdom 5234",
-   "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.243.127:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP"
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.115.142:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L180",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.196.17:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-77",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.59.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-16",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@3.235.14.204:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A859",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@54.187.16.62:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A410",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.104.143.16:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L501",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@16.170.6.90:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A66",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.153.246:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-61",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.115.43:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L16",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.192.231:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-26",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@134.209.89.161:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-22",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@34.251.232.95:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Ireland A241",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@35.178.87.11:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A795",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@3.252.89.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Ireland A386",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.251.206:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L700",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@184.195.191.72:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A567",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@167.99.198.28:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-64",
+   "vless://40992c2a-513e-4837-9594-23411fd42afd@13.41.95.91:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A702"
   ],
   "splash_servers": [
-   "vless://4847d6dd-5c7f-459a-8799-606da5851937@54.146.85.146:449?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2xb48uGmyibpXRC9-fRi5PoiSv3hyxqZLaaaC5xwgHU&security=reality&sid=40f3&sni=old.www.cloudflare.com&spx=%2Fd5483837b209b00&support-x25519mlkem768=true&type=tcp#xdrpanel81\r",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@35.92.235.209:441?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2Mp-UOamHDx637zcxG3hZ6trQ5pcruSngCvdpRUkdCc&security=reality&sid=968887e946&sni=old.www.cloudflare.com&spx=%2F37046fdfb7793c7&support-x25519mlkem768=true&type=tcp#bita74\r",
-   "vless://4847d6dd-5c7f-459a-8799-606da5851937@34.244.51.23:449?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2xb48uGmyibpXRC9-fRi5PoiSv3hyxqZLaaaC5xwgHU&security=reality&sid=40f3&sni=old.www.cloudflare.com&spx=%2Fd5483837b209b00&support-x25519mlkem768=true&type=tcp#xdrpanel81\r",
-   "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@52.28.33.44:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85\r",
-   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@52.28.88.223:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@44.223.12.81:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-   "vless://0e46108b-fc68-4128-8487-ba2588935025@13.55.181.38:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44\r",
-   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@44.238.31.220:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
-   "vless://21e630e7-1947-4800-879e-0752e45a3249@16.171.110.10:448?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=o-7rr4bik71gI4JU4mct7KaFxqiZQtswn3lLuN3cyzs&security=reality&sid=96a7a9d2&sni=www.cloudflare.com&spx=%2F9c4a9bb6841b197&support-x25519mlkem768=true&type=tcp#azar64\r",
-   "vless://91098444-9012-4c17-8aa8-65cf2d407430@35.177.244.231:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@15.224.0.79:450?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gpHpQpxqDqoD2Psnm_XtY8ngmat9516UKZRfok21tWk&security=reality&sid=56eb2219f51153&sni=www.cloudflare.com&spx=%2Ff9ac0ae3488eccc&support-x25519mlkem768=true&type=tcp#sajide911",
-   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@16.52.82.248:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@51.20.93.29:446?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=wo2Q1uJEjDHzgavGpqjGL3kgY1WauEl-pl5JgEO-bw4&security=reality&sid=209c3e81761854&sni=old.www.cloudflare.com&spx=%2F2bfedffcd0444f5&support-x25519mlkem768=true&type=tcp#akbaradin99\r",
-   "vless://21e630e7-1947-4800-879e-0752e45a3249@16.52.233.64:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64\r",
-   "vless://21e630e7-1947-4800-879e-0752e45a3249@13.37.129.197:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-   "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@3.98.110.171:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85\r",
-   "vless://0e46108b-fc68-4128-8487-ba2588935025@51.44.169.166:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.170.237.171:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-   "vless://0e46108b-fc68-4128-8487-ba2588935025@56.228.134.19:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@18.184.208.82:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99\r",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@34.219.197.229:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
-   "vless://91098444-9012-4c17-8aa8-65cf2d407430@44.254.148.224:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-   "vless://4847d6dd-5c7f-459a-8799-606da5851937@54.246.61.77:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81\r",
-   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.170.78.26:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r",
-   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.225.94.198:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
-   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.37.119.22:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
-   "vless://21e630e7-1947-4800-879e-0752e45a3249@63.180.121.228:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@3.65.205.51:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@13.37.134.107:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
-   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@3.10.47.131:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.45.51.109:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.184.136.110:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@15.223.188.44:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r",
+   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.135.96.101:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r",
+   "vless://4847d6dd-5c7f-459a-8799-606da5851937@13.53.99.34:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+   "vless://0e46108b-fc68-4128-8487-ba2588935025@35.87.113.246:447?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=1B-WJ45KY9SUrsqSUfyH7znYxw2q5Ez6ZByFhhYzFw4&security=reality&sid=c632bcc52891&sni=www.cloudflare.com&spx=%2F910afa9ce1da14e&support-x25519mlkem768=true&type=tcp#kobra44\r",
+   "vless://21e630e7-1947-4800-879e-0752e45a3249@56.228.105.216:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.24.69.46:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
+   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.119.213.112:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r",
+   "vless://4847d6dd-5c7f-459a-8799-606da5851937@3.129.42.19:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@15.237.214.41:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+   "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@54.154.106.47:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+   "vless://91098444-9012-4c17-8aa8-65cf2d407430@13.55.181.38:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25\r",
+   "vless://4847d6dd-5c7f-459a-8799-606da5851937@18.133.231.142:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+   "vless://91098444-9012-4c17-8aa8-65cf2d407430@18.225.162.164:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
+   "vless://21e630e7-1947-4800-879e-0752e45a3249@3.235.11.47:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
+   "vless://4847d6dd-5c7f-459a-8799-606da5851937@18.201.58.4:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+   "vless://21e630e7-1947-4800-879e-0752e45a3249@13.239.196.150:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64\r",
+   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@3.79.230.225:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r",
+   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@63.177.242.182:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@3.145.63.255:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r",
+   "vless://0e46108b-fc68-4128-8487-ba2588935025@35.95.60.140:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+   "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@18.227.224.46:444?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=W8d5dOimZJLyNifUQKvY08m9qjLTxVcB5F9p_VQ8xzU&security=reality&sid=d2b004a2&sni=old.www.cloudflare.com&spx=%2F6ed037d8d5a152f&support-x25519mlkem768=true&type=tcp#diabla33\r",
+   "vless://0e46108b-fc68-4128-8487-ba2588935025@51.20.136.30:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@16.52.233.64:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r",
+   "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.148.14.146:446?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=wo2Q1uJEjDHzgavGpqjGL3kgY1WauEl-pl5JgEO-bw4&security=reality&sid=209c3e81761854&sni=old.www.cloudflare.com&spx=%2F2bfedffcd0444f5&support-x25519mlkem768=true&type=tcp#akbaradin99\r",
+   "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@54.242.231.111:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
+   "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@18.135.96.101:442?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=R2TBDV2T5Z4deUJCfr4o2qC1Kb6sZaPhRHp_3rai-QY&security=reality&sid=70cb70c57d409283&sni=old.www.cloudflare.com&spx=%2F54825f6fc395ff4&support-x25519mlkem768=true&type=tcp#zalo85\r",
+   "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.53.99.34:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
+   "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.44.216.114:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r",
    "vless://a223ebdb-2098-431a-96c3-38384188c93e@156.244.16.60:443?type=tcp&path=%2F&host=zula.ir&headerType=http&security=none#Germany%20PO"
   ],
   "app_config": {
@@ -263,7 +260,7 @@
    "max_ping": "30",
    "stop_time": 120,
    "bc": "ca-app-pub-7182999367757973/4306998324",
-   "time": 48,
+   "time": 49,
    "status": "off",
    "update": "off",
    "reward": "2294529",
@@ -429,7 +426,7 @@
      "max_ping": "30",
      "stop_time": 120,
      "bc": "ca-app-pub-7182999367757973/4306998324",
-     "time": 48,
+     "time": 49,
      "status": "off",
      "update": "off",
      "reward": "2294529",
@@ -481,186 +478,186 @@
     ],
     "servers": [
      {
-      "config": "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.246.56:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP"
+      "config": "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula"
      },
      {
-      "config": "vless://576e7234-470e-4fef-b094-6d1ddad49d35@aws49-1d3e.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Da6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo&security=tls&sni=aws49-1d3e.ir-learn.com&type=ws#United Kingdom 9546"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.188.141:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L353"
      },
      {
-      "config": "vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws6.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws6.ir-learn.com&type=ws#Sweden VIP ZONE"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.80.152:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-39"
      },
      {
-      "config": "vless://9015c509-fcfe-46b9-b417-cebac4a0273b@aws36-dec3.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&security=tls&sni=aws36-dec3.ir-learn.com&type=ws#United States 7392"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.126.112:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-48"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@35.182.139.32:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A62"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@44.250.91.146:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A58"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@64.227.41.210:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-67"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@18.168.13.62:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A62"
      },
      {
-      "config": "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.6:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@13.60.144.49:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A282"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.236.42:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Netherlands TC0"
+      "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@143.110.171.245:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-66"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.115.142:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L180"
      },
      {
-      "config": "vless://83462587-b25b-4e4d-87a7-ee1448988a1e@23.21.78.224:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Drltll99a13k00m7bheqvv96kw69ce6jxp3vtjtsmb5aai8hjvle4bqz5h5jqm9t3&security=tls&sni=aws98-e05a.ir-learn.com&type=ws#United States 2671"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@18.195.210.241:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany A339"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@137.184.54.73:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-55"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.196.17:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-77"
      },
      {
       "config": "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@18.171.117.200:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A974"
-     },
-     {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.143.198:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-22"
-     },
-     {
-      "config": "vless://e3824a33-2418-46b2-9e0a-2bc5eb88029b@aws33-a931.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dv04oed9stq69wgms8ddlo4pd7zd9wtsfwfozm8k90vvu2xf1goi4li62m9ed2ezt&security=tls&sni=aws33-a931.ir-learn.com&type=ws#France 2974"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.59.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-16"
      },
      {
       "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.116.142:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L606"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@3.235.14.204:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A859"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.147.214:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L25"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@54.187.16.62:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A410"
      },
      {
-      "config": "vless://d1fbb197-1139-4b28-90a5-bbf2c43f009c@s5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=s5.ir-learn.com&path=%2Fcpanel%2Fapi%2Flogs%2Fkey%3D9989541654152f1efsf56sefsef2sefse3f&security=tls&sni=s5.ir-learn.com&type=ws#Germany COCO"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.104.143.16:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L501"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.141:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#France L231"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@16.170.6.90:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A66"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@13.63.148.139:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A960"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.153.246:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-61"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.247.87:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L303"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.115.43:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L16"
      },
      {
-      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@100.29.191.241:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#United States A172"
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.192.231:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-26"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@134.209.89.161:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-22"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@34.251.232.95:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Ireland A241"
+     },
+     {
+      "config": "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@35.178.87.11:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A795"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@3.252.89.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Ireland A386"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.251.206:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L700"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@184.195.191.72:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A567"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@167.99.198.28:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-64"
+     },
+     {
+      "config": "vless://40992c2a-513e-4837-9594-23411fd42afd@13.41.95.91:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A702"
      },
      {
       "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT"
-     },
-     {
-      "config": "vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws7.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws7.ir-learn.com&type=ws#Germany VIP ZONE"
-     },
-     {
-      "config": "vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&security=tls&sni=aws59-8a46.ir-learn.com&type=ws#Ireland 7095"
-     },
-     {
-      "config": "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#France 998"
-     },
-     {
-      "config": "vless://3485b061-a6ce-4e8a-b5ed-f272a69abc9e@13.43.127.179:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn&security=tls&sni=aws85-91fd.ir-learn.com&type=ws#United Kingdom 5234"
-     },
-     {
-      "config": "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.243.127:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP"
      }
     ],
     "splash": [
      {
-      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@54.146.85.146:449?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2xb48uGmyibpXRC9-fRi5PoiSv3hyxqZLaaaC5xwgHU&security=reality&sid=40f3&sni=old.www.cloudflare.com&spx=%2Fd5483837b209b00&support-x25519mlkem768=true&type=tcp#xdrpanel81\r"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.45.51.109:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@35.92.235.209:441?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2Mp-UOamHDx637zcxG3hZ6trQ5pcruSngCvdpRUkdCc&security=reality&sid=968887e946&sni=old.www.cloudflare.com&spx=%2F37046fdfb7793c7&support-x25519mlkem768=true&type=tcp#bita74\r"
+      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.184.136.110:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r"
      },
      {
-      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@34.244.51.23:449?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2xb48uGmyibpXRC9-fRi5PoiSv3hyxqZLaaaC5xwgHU&security=reality&sid=40f3&sni=old.www.cloudflare.com&spx=%2Fd5483837b209b00&support-x25519mlkem768=true&type=tcp#xdrpanel81\r"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@15.223.188.44:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r"
      },
      {
-      "config": "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@52.28.33.44:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85\r"
+      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.135.96.101:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r"
      },
      {
-      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@52.28.88.223:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r"
+      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@13.53.99.34:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@44.223.12.81:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
+      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@35.87.113.246:447?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=1B-WJ45KY9SUrsqSUfyH7znYxw2q5Ez6ZByFhhYzFw4&security=reality&sid=c632bcc52891&sni=www.cloudflare.com&spx=%2F910afa9ce1da14e&support-x25519mlkem768=true&type=tcp#kobra44\r"
      },
      {
-      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@13.55.181.38:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44\r"
+      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@56.228.105.216:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
      },
      {
-      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@44.238.31.220:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.24.69.46:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88"
      },
      {
-      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@16.171.110.10:448?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=o-7rr4bik71gI4JU4mct7KaFxqiZQtswn3lLuN3cyzs&security=reality&sid=96a7a9d2&sni=www.cloudflare.com&spx=%2F9c4a9bb6841b197&support-x25519mlkem768=true&type=tcp#azar64\r"
+      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.119.213.112:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r"
      },
      {
-      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@35.177.244.231:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
+      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@3.129.42.19:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81"
      },
      {
-      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@15.224.0.79:450?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gpHpQpxqDqoD2Psnm_XtY8ngmat9516UKZRfok21tWk&security=reality&sid=56eb2219f51153&sni=www.cloudflare.com&spx=%2Ff9ac0ae3488eccc&support-x25519mlkem768=true&type=tcp#sajide911"
+      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@15.237.214.41:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33"
      },
      {
-      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@16.52.82.248:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88"
+      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@54.154.106.47:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@51.20.93.29:446?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=wo2Q1uJEjDHzgavGpqjGL3kgY1WauEl-pl5JgEO-bw4&security=reality&sid=209c3e81761854&sni=old.www.cloudflare.com&spx=%2F2bfedffcd0444f5&support-x25519mlkem768=true&type=tcp#akbaradin99\r"
+      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@13.55.181.38:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25\r"
      },
      {
-      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@16.52.233.64:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64\r"
+      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@18.133.231.142:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81"
      },
      {
-      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@13.37.129.197:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
+      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@18.225.162.164:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
      },
      {
-      "config": "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@3.98.110.171:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85\r"
+      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@3.235.11.47:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
      },
      {
-      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@51.44.169.166:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44"
+      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@18.201.58.4:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.170.237.171:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
+      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@13.239.196.150:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64\r"
      },
      {
-      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@56.228.134.19:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44"
+      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@3.79.230.225:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@18.184.208.82:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99\r"
+      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@63.177.242.182:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@34.219.197.229:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@3.145.63.255:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r"
      },
      {
-      "config": "vless://91098444-9012-4c17-8aa8-65cf2d407430@44.254.148.224:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25"
+      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@35.95.60.140:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44"
      },
      {
-      "config": "vless://4847d6dd-5c7f-459a-8799-606da5851937@54.246.61.77:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81\r"
+      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@18.227.224.46:444?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=W8d5dOimZJLyNifUQKvY08m9qjLTxVcB5F9p_VQ8xzU&security=reality&sid=d2b004a2&sni=old.www.cloudflare.com&spx=%2F6ed037d8d5a152f&support-x25519mlkem768=true&type=tcp#diabla33\r"
      },
      {
-      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.170.78.26:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r"
+      "config": "vless://0e46108b-fc68-4128-8487-ba2588935025@51.20.136.30:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44"
      },
      {
-      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.225.94.198:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63"
+      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@16.52.233.64:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r"
      },
      {
-      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.37.119.22:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r"
+      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.148.14.146:446?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=wo2Q1uJEjDHzgavGpqjGL3kgY1WauEl-pl5JgEO-bw4&security=reality&sid=209c3e81761854&sni=old.www.cloudflare.com&spx=%2F2bfedffcd0444f5&support-x25519mlkem768=true&type=tcp#akbaradin99\r"
      },
      {
-      "config": "vless://21e630e7-1947-4800-879e-0752e45a3249@63.180.121.228:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64"
+      "config": "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@54.242.231.111:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63"
      },
      {
-      "config": "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@3.65.205.51:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911"
+      "config": "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@18.135.96.101:442?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=R2TBDV2T5Z4deUJCfr4o2qC1Kb6sZaPhRHp_3rai-QY&security=reality&sid=70cb70c57d409283&sni=old.www.cloudflare.com&spx=%2F54825f6fc395ff4&support-x25519mlkem768=true&type=tcp#zalo85\r"
      },
      {
-      "config": "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@13.37.134.107:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33"
+      "config": "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.53.99.34:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74"
      },
      {
-      "config": "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@3.10.47.131:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99"
+      "config": "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.44.216.114:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r"
      },
      {
       "config": "vless://a223ebdb-2098-431a-96c3-38384188c93e@156.244.16.60:443?type=tcp&path=%2F&host=zula.ir&headerType=http&security=none#Germany%20PO"
@@ -681,8 +678,8 @@
   ],
   "count": {
    "normal": 4,
-   "smart": 1,
-   "unique_vless": 1
+   "smart": 3,
+   "unique_vless": 3
   },
   "baseUrl": "https://api.gem-panel.com",
   "domains": [
@@ -998,7 +995,9 @@
    }
   },
   "vless": [
-   "vless://9b2c1473-6f65-4da2-a40d-4a4477ba897a@tehrantimes.com:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=3b0103&spiderX=/8c0fcdef2942eba&encryption=none#SMART%20multi-vless-balanced%201"
+   "vless://9b2c1473-6f65-4da2-a40d-4a4477ba897a@tehrantimes.com:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=3b0103&spiderX=/8c0fcdef2942eba&encryption=none#SMART%20multi-vless-balanced%201",
+   "vless://d6c57f30-6772-4b88-acd0-1415d31ed4fa@miare.ir:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=53034333&spiderX=/fa98b7b6e27232a&encryption=none#SMART%20multi-vless-balanced%201",
+   "vless://92d03a60-3c75-4024-9819-f4ed5684590a@alef.ir:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=8e23b537aa&spiderX=/09fb6ef27e1b8cc&encryption=none#SMART%20multi-vless-balanced%201"
   ],
   "payload": {
    "baseUrl": "https://api.gem-panel.com",
@@ -1015,7 +1014,7 @@
       "name": "shah 135",
       "country": "NL",
       "protocol": "json",
-      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"serveStale\": false,\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-51508f2498fe.duivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-51508f2498fe.duivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-51508f2498fe.duivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-51508f2498fe.duivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-51508f2498fe.duivert.ir\",\n            \"method\": \"chacha20-ietf-poly1305\",\n            \"password\": \"gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo\",\n            \"port\": 443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\",\n          \"tcpKeepAliveIdle\": 30,\n          \"tcpKeepAliveInterval\": 15\n        }\n      },\n      \"tag\": \"axel-135\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"axel-client-dns\"\n    },\n    {\n      \"protocol\": \"blackhole\",\n      \"settings\": {},\n      \"tag\": \"block-quic-over-tcp-only\"\n    }\n  ],\n  \"remarks\": \"shah 135\",\n  \"routing\": {\n    \"rules\": [\n      {\n        \"network\": \"udp\",\n        \"outboundTag\": \"block-quic-over-tcp-only\",\n        \"port\": \"443\",\n        \"type\": \"field\"\n      },\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"axel-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
+      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"serveStale\": false,\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-9bf5120dc68a.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-9bf5120dc68a.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-9bf5120dc68a.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"disableCache\": true,\n        \"domains\": [\n          \"full:a-9bf5120dc68a.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"135.126.79.0/24\",\n          \"191.222.249.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-9bf5120dc68a.luivert.ir\",\n            \"method\": \"chacha20-ietf-poly1305\",\n            \"password\": \"gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo\",\n            \"port\": 443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\",\n          \"tcpKeepAliveIdle\": 30,\n          \"tcpKeepAliveInterval\": 15\n        }\n      },\n      \"tag\": \"axel-135\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"axel-client-dns\"\n    },\n    {\n      \"protocol\": \"blackhole\",\n      \"settings\": {},\n      \"tag\": \"block-quic-over-tcp-only\"\n    }\n  ],\n  \"remarks\": \"shah 135\",\n  \"routing\": {\n    \"rules\": [\n      {\n        \"network\": \"udp\",\n        \"outboundTag\": \"block-quic-over-tcp-only\",\n        \"port\": \"443\",\n        \"type\": \"field\"\n      },\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"axel-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
       "regions": ""
      },
      {
@@ -1023,7 +1022,7 @@
       "name": "shah 03",
       "country": "NL",
       "protocol": "json",
-      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"domains\": [\n          \"full:a-4f214f8429fa.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"domains\": [\n          \"full:a-4f214f8429fa.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"domains\": [\n          \"full:a-4f214f8429fa.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"domains\": [\n          \"full:a-4f214f8429fa.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"observatory\": {\n    \"enableConcurrency\": false,\n    \"probeInterval\": \"45s\",\n    \"probeURL\": \"https://www.google.com/generate_204\",\n    \"subjectSelector\": [\n      \"rasa-ip-primary\"\n    ]\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"89.126.224.15\",\n            \"method\": \"chacha20-ietf-poly1305\",\n            \"password\": \"BW9CI_RDh7jNryPrPpbp-o_n9XH1_ttvecML\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"rasa-ip-primary\"\n    },\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-4f214f8429fa.fuivert.ir\",\n            \"method\": \"chacha20-ietf-poly1305\",\n            \"password\": \"BW9CI_RDh7jNryPrPpbp-o_n9XH1_ttvecML\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"proxy-domain-a-4f214f8429fa.fuivert.ir\"\n    },\n    {\n      \"protocol\": \"freedom\",\n      \"tag\": \"direct\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"chance-client-dns\"\n    }\n  ],\n  \"remarks\": \"shah 03\",\n  \"routing\": {\n    \"balancers\": [\n      {\n        \"fallbackTag\": \"proxy-domain-a-4f214f8429fa.fuivert.ir\",\n        \"selector\": [\n          \"rasa-ip-primary\"\n        ],\n        \"strategy\": {\n          \"type\": \"roundRobin\"\n        },\n        \"tag\": \"rasa-ip-domain-failover\"\n      }\n    ],\n    \"rules\": [\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"chance-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      },\n      {\n        \"balancerTag\": \"rasa-ip-domain-failover\",\n        \"network\": \"tcp,udp\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
+      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"domains\": [\n          \"full:a-b2f1aa60ef3f.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"domains\": [\n          \"full:a-b2f1aa60ef3f.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"domains\": [\n          \"full:a-b2f1aa60ef3f.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"domains\": [\n          \"full:a-b2f1aa60ef3f.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.224.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"observatory\": {\n    \"enableConcurrency\": false,\n    \"probeInterval\": \"45s\",\n    \"probeURL\": \"https://www.google.com/generate_204\",\n    \"subjectSelector\": [\n      \"rasa-ip-primary\"\n    ]\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"89.126.224.15\",\n            \"method\": \"chacha20-ietf-poly1305\",\n            \"password\": \"BW9CI_RDh7jNryPrPpbp-o_n9XH1_ttvecML\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"rasa-ip-primary\"\n    },\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-b2f1aa60ef3f.luivert.ir\",\n            \"method\": \"chacha20-ietf-poly1305\",\n            \"password\": \"BW9CI_RDh7jNryPrPpbp-o_n9XH1_ttvecML\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"proxy-domain-a-b2f1aa60ef3f.luivert.ir\"\n    },\n    {\n      \"protocol\": \"freedom\",\n      \"tag\": \"direct\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"chance-client-dns\"\n    }\n  ],\n  \"remarks\": \"shah 03\",\n  \"routing\": {\n    \"balancers\": [\n      {\n        \"fallbackTag\": \"proxy-domain-a-b2f1aa60ef3f.luivert.ir\",\n        \"selector\": [\n          \"rasa-ip-primary\"\n        ],\n        \"strategy\": {\n          \"type\": \"roundRobin\"\n        },\n        \"tag\": \"rasa-ip-domain-failover\"\n      }\n    ],\n    \"rules\": [\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"chance-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      },\n      {\n        \"balancerTag\": \"rasa-ip-domain-failover\",\n        \"network\": \"tcp,udp\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
       "regions": ""
      },
      {
@@ -1031,7 +1030,7 @@
       "name": "shah 01",
       "country": "NL",
       "protocol": "json",
-      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"domains\": [\n          \"full:a-d6b53300ccfb.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"domains\": [\n          \"full:a-d6b53300ccfb.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"domains\": [\n          \"full:a-d6b53300ccfb.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"domains\": [\n          \"full:a-d6b53300ccfb.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"observatory\": {\n    \"enableConcurrency\": false,\n    \"probeInterval\": \"45s\",\n    \"probeURL\": \"https://www.google.com/generate_204\",\n    \"subjectSelector\": [\n      \"rasa-ip-primary\"\n    ]\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"201.11.239.94\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"52d94ade1836ec4024f7b6abb6765a00\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"rasa-ip-primary\"\n    },\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-d6b53300ccfb.nuivert.ir\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"52d94ade1836ec4024f7b6abb6765a00\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"proxy-domain-a-d6b53300ccfb.nuivert.ir\"\n    },\n    {\n      \"protocol\": \"freedom\",\n      \"tag\": \"direct\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"chance-client-dns\"\n    }\n  ],\n  \"remarks\": \"shah 01\",\n  \"routing\": {\n    \"balancers\": [\n      {\n        \"fallbackTag\": \"proxy-domain-a-d6b53300ccfb.nuivert.ir\",\n        \"selector\": [\n          \"rasa-ip-primary\"\n        ],\n        \"strategy\": {\n          \"type\": \"roundRobin\"\n        },\n        \"tag\": \"rasa-ip-domain-failover\"\n      }\n    ],\n    \"rules\": [\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"chance-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      },\n      {\n        \"balancerTag\": \"rasa-ip-domain-failover\",\n        \"network\": \"tcp,udp\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
+      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"domains\": [\n          \"full:a-ced2b8067e65.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"domains\": [\n          \"full:a-ced2b8067e65.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"domains\": [\n          \"full:a-ced2b8067e65.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"domains\": [\n          \"full:a-ced2b8067e65.fuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"201.11.239.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"observatory\": {\n    \"enableConcurrency\": false,\n    \"probeInterval\": \"45s\",\n    \"probeURL\": \"https://www.google.com/generate_204\",\n    \"subjectSelector\": [\n      \"rasa-ip-primary\"\n    ]\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"201.11.239.99\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"52d94ade1836ec4024f7b6abb6765a00\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"rasa-ip-primary\"\n    },\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-ced2b8067e65.fuivert.ir\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"52d94ade1836ec4024f7b6abb6765a00\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"proxy-domain-a-ced2b8067e65.fuivert.ir\"\n    },\n    {\n      \"protocol\": \"freedom\",\n      \"tag\": \"direct\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"chance-client-dns\"\n    }\n  ],\n  \"remarks\": \"shah 01\",\n  \"routing\": {\n    \"balancers\": [\n      {\n        \"fallbackTag\": \"proxy-domain-a-ced2b8067e65.fuivert.ir\",\n        \"selector\": [\n          \"rasa-ip-primary\"\n        ],\n        \"strategy\": {\n          \"type\": \"roundRobin\"\n        },\n        \"tag\": \"rasa-ip-domain-failover\"\n      }\n    ],\n    \"rules\": [\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"chance-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      },\n      {\n        \"balancerTag\": \"rasa-ip-domain-failover\",\n        \"network\": \"tcp,udp\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
       "regions": ""
      },
      {
@@ -1039,7 +1038,7 @@
       "name": "shah 02",
       "country": "NL",
       "protocol": "json",
-      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"domains\": [\n          \"full:a-eb0fe8b87aa9.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"domains\": [\n          \"full:a-eb0fe8b87aa9.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"domains\": [\n          \"full:a-eb0fe8b87aa9.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"domains\": [\n          \"full:a-eb0fe8b87aa9.luivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"observatory\": {\n    \"enableConcurrency\": false,\n    \"probeInterval\": \"45s\",\n    \"probeURL\": \"https://www.google.com/generate_204\",\n    \"subjectSelector\": [\n      \"rasa-ip-primary\"\n    ]\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"89.126.226.93\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"33aadf08aa19d63a9c341ffe27bdb027\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"rasa-ip-primary\"\n    },\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-eb0fe8b87aa9.luivert.ir\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"33aadf08aa19d63a9c341ffe27bdb027\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"proxy-domain-a-eb0fe8b87aa9.luivert.ir\"\n    },\n    {\n      \"protocol\": \"freedom\",\n      \"tag\": \"direct\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"chance-client-dns\"\n    }\n  ],\n  \"remarks\": \"shah 02\",\n  \"routing\": {\n    \"balancers\": [\n      {\n        \"fallbackTag\": \"proxy-domain-a-eb0fe8b87aa9.luivert.ir\",\n        \"selector\": [\n          \"rasa-ip-primary\"\n        ],\n        \"strategy\": {\n          \"type\": \"roundRobin\"\n        },\n        \"tag\": \"rasa-ip-domain-failover\"\n      }\n    ],\n    \"rules\": [\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"chance-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      },\n      {\n        \"balancerTag\": \"rasa-ip-domain-failover\",\n        \"network\": \"tcp,udp\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
+      "config": "{\n  \"dns\": {\n    \"enableParallelQuery\": false,\n    \"hosts\": {},\n    \"servers\": [\n      {\n        \"address\": \"tcp+local://1.1.1.1:53\",\n        \"domains\": [\n          \"full:a-8d50d2ddaac6.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-primary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"tcp+local://8.8.8.8:53\",\n        \"domains\": [\n          \"full:a-8d50d2ddaac6.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-secondary\",\n        \"timeoutMs\": 1000\n      },\n      {\n        \"address\": \"https+local://1.1.1.1/dns-query\",\n        \"domains\": [\n          \"full:a-8d50d2ddaac6.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": false,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-cloudflare\",\n        \"timeoutMs\": 2300\n      },\n      {\n        \"address\": \"https+local://8.8.8.8/dns-query\",\n        \"domains\": [\n          \"full:a-8d50d2ddaac6.nuivert.ir\"\n        ],\n        \"expectedIPs\": [\n          \"89.126.226.0/24\"\n        ],\n        \"finalQuery\": true,\n        \"queryStrategy\": \"UseIPv4\",\n        \"serveStale\": false,\n        \"skipFallback\": true,\n        \"tag\": \"subscription-bootstrap-dns-protected-doh-google\",\n        \"timeoutMs\": 2300\n      },\n      \"tcp://1.1.1.1:53\",\n      \"tcp://8.8.8.8:53\"\n    ],\n    \"tag\": \"dns-module\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      },\n      \"sniffing\": {\n        \"destOverride\": [\n          \"http\",\n          \"tls\",\n          \"quic\"\n        ],\n        \"enabled\": true,\n        \"routeOnly\": false\n      },\n      \"tag\": \"socks\"\n    }\n  ],\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"observatory\": {\n    \"enableConcurrency\": false,\n    \"probeInterval\": \"45s\",\n    \"probeURL\": \"https://www.google.com/generate_204\",\n    \"subjectSelector\": [\n      \"rasa-ip-primary\"\n    ]\n  },\n  \"outbounds\": [\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"89.126.226.98\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"33aadf08aa19d63a9c341ffe27bdb027\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"rasa-ip-primary\"\n    },\n    {\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"a-8d50d2ddaac6.nuivert.ir\",\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"33aadf08aa19d63a9c341ffe27bdb027\",\n            \"port\": 1443\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"sockopt\": {\n          \"domainStrategy\": \"ForceIPv4\"\n        }\n      },\n      \"tag\": \"proxy-domain-a-8d50d2ddaac6.nuivert.ir\"\n    },\n    {\n      \"protocol\": \"freedom\",\n      \"tag\": \"direct\"\n    },\n    {\n      \"protocol\": \"dns\",\n      \"settings\": {},\n      \"tag\": \"chance-client-dns\"\n    }\n  ],\n  \"remarks\": \"shah 02\",\n  \"routing\": {\n    \"balancers\": [\n      {\n        \"fallbackTag\": \"proxy-domain-a-8d50d2ddaac6.nuivert.ir\",\n        \"selector\": [\n          \"rasa-ip-primary\"\n        ],\n        \"strategy\": {\n          \"type\": \"roundRobin\"\n        },\n        \"tag\": \"rasa-ip-domain-failover\"\n      }\n    ],\n    \"rules\": [\n      {\n        \"inboundTag\": [\n          \"socks\"\n        ],\n        \"network\": \"tcp,udp\",\n        \"outboundTag\": \"chance-client-dns\",\n        \"port\": \"53\",\n        \"type\": \"field\"\n      },\n      {\n        \"balancerTag\": \"rasa-ip-domain-failover\",\n        \"network\": \"tcp,udp\",\n        \"type\": \"field\"\n      }\n    ]\n  }\n}",
       "regions": ""
      }
     ],
@@ -1050,6 +1049,22 @@
       "country": "GO",
       "protocol": "json",
       "config": "{\"dns\":{\"enableParallelQuery\":false,\"hosts\":{\"tehrantimes.com\":\"88.218.16.147\"},\"serveStale\":false,\"servers\":[\"tcp://1.1.1.1:53\",\"tcp://8.8.8.8:53\"],\"tag\":\"dns-module\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"tag\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true},\"sniffing\":{\"destOverride\":[\"http\",\"tls\",\"quic\"],\"enabled\":true,\"routeOnly\":false}}],\"outbounds\":[{\"protocol\":\"vless\",\"settings\":{\"address\":\"tehrantimes.com\",\"port\":2006,\"id\":\"9b2c1473-6f65-4da2-a40d-4a4477ba897a\",\"encryption\":\"none\",\"flow\":\"\",\"level\":8},\"streamSettings\":{\"network\":\"tcp\",\"security\":\"reality\",\"realitySettings\":{\"serverName\":\"intel.com\",\"fingerprint\":\"chrome\",\"publicKey\":\"_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E\",\"shortId\":\"3b0103\",\"spiderX\":\"/8c0fcdef2942eba\"},\"tcpSettings\":{\"header\":{\"type\":\"none\"}},\"sockopt\":{\"domainStrategy\":\"ForceIPv4\",\"tcpKeepAliveIdle\":30,\"tcpKeepAliveInterval\":15}},\"mux\":{\"concurrency\":-1,\"enabled\":false},\"tag\":\"proxy-1\"},{\"protocol\":\"dns\",\"settings\":{},\"tag\":\"axel-client-dns\"},{\"protocol\":\"blackhole\",\"settings\":{},\"tag\":\"block-quic-over-tcp-only\"},{\"protocol\":\"freedom\",\"tag\":\"direct\",\"streamSettings\":{\"network\":\"tcp\",\"sockopt\":{\"domainStrategy\":\"UseIP\"}}}],\"log\":{\"loglevel\":\"warning\"},\"remarks\":\"multi-vless-balanced 1\",\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"port\":\"443\",\"outboundTag\":\"block-quic-over-tcp-only\"},{\"type\":\"field\",\"inboundTag\":[\"socks\"],\"network\":\"tcp,udp\",\"port\":\"53\",\"outboundTag\":\"axel-client-dns\"},{\"type\":\"field\",\"domain\":[\"geosite:category-ir\",\"domain:ir\"],\"outboundTag\":\"direct\"},{\"type\":\"field\",\"ip\":[\"geoip:ir\"],\"outboundTag\":\"direct\"}],\"domainStrategy\":\"IPIfNonMatch\"}}",
+      "regions": ""
+     },
+     {
+      "id": "45814153",
+      "name": "Zenith-82BF0C",
+      "country": "GO",
+      "protocol": "json",
+      "config": "{\"dns\":{\"enableParallelQuery\":false,\"hosts\":{\"miare.ir\":\"88.218.16.147\"},\"serveStale\":false,\"servers\":[\"tcp://1.1.1.1:53\",\"tcp://8.8.8.8:53\"],\"tag\":\"dns-module\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"tag\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true},\"sniffing\":{\"destOverride\":[\"http\",\"tls\",\"quic\"],\"enabled\":true,\"routeOnly\":false}}],\"outbounds\":[{\"protocol\":\"vless\",\"settings\":{\"address\":\"miare.ir\",\"port\":2006,\"id\":\"d6c57f30-6772-4b88-acd0-1415d31ed4fa\",\"encryption\":\"none\",\"flow\":\"\",\"level\":8},\"streamSettings\":{\"network\":\"tcp\",\"security\":\"reality\",\"realitySettings\":{\"serverName\":\"intel.com\",\"fingerprint\":\"chrome\",\"publicKey\":\"_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E\",\"shortId\":\"53034333\",\"spiderX\":\"/fa98b7b6e27232a\"},\"tcpSettings\":{\"header\":{\"type\":\"none\"}},\"sockopt\":{\"domainStrategy\":\"ForceIPv4\",\"tcpKeepAliveIdle\":30,\"tcpKeepAliveInterval\":15}},\"mux\":{\"concurrency\":-1,\"enabled\":false},\"tag\":\"proxy-1\"},{\"protocol\":\"dns\",\"settings\":{},\"tag\":\"axel-client-dns\"},{\"protocol\":\"blackhole\",\"settings\":{},\"tag\":\"block-quic-over-tcp-only\"},{\"protocol\":\"freedom\",\"tag\":\"direct\",\"streamSettings\":{\"network\":\"tcp\",\"sockopt\":{\"domainStrategy\":\"UseIP\"}}}],\"log\":{\"loglevel\":\"warning\"},\"remarks\":\"multi-vless-balanced 1\",\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"port\":\"443\",\"outboundTag\":\"block-quic-over-tcp-only\"},{\"type\":\"field\",\"inboundTag\":[\"socks\"],\"network\":\"tcp,udp\",\"port\":\"53\",\"outboundTag\":\"axel-client-dns\"},{\"type\":\"field\",\"domain\":[\"geosite:category-ir\",\"domain:ir\"],\"outboundTag\":\"direct\"},{\"type\":\"field\",\"ip\":[\"geoip:ir\"],\"outboundTag\":\"direct\"}],\"domainStrategy\":\"IPIfNonMatch\"}}",
+      "regions": ""
+     },
+     {
+      "id": "45814190",
+      "name": "Orbit-E4179B",
+      "country": "GO",
+      "protocol": "json",
+      "config": "{\"dns\":{\"enableParallelQuery\":false,\"hosts\":{\"alef.ir\":\"88.218.16.147\"},\"serveStale\":false,\"servers\":[\"tcp://1.1.1.1:53\",\"tcp://8.8.8.8:53\"],\"tag\":\"dns-module\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"tag\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true},\"sniffing\":{\"destOverride\":[\"http\",\"tls\",\"quic\"],\"enabled\":true,\"routeOnly\":false}}],\"outbounds\":[{\"protocol\":\"vless\",\"settings\":{\"address\":\"alef.ir\",\"port\":2006,\"id\":\"92d03a60-3c75-4024-9819-f4ed5684590a\",\"encryption\":\"none\",\"flow\":\"\",\"level\":8},\"streamSettings\":{\"network\":\"tcp\",\"security\":\"reality\",\"realitySettings\":{\"serverName\":\"intel.com\",\"fingerprint\":\"chrome\",\"publicKey\":\"_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E\",\"shortId\":\"8e23b537aa\",\"spiderX\":\"/09fb6ef27e1b8cc\"},\"tcpSettings\":{\"header\":{\"type\":\"none\"}},\"sockopt\":{\"domainStrategy\":\"ForceIPv4\",\"tcpKeepAliveIdle\":30,\"tcpKeepAliveInterval\":15}},\"mux\":{\"concurrency\":-1,\"enabled\":false},\"tag\":\"proxy-1\"},{\"protocol\":\"dns\",\"settings\":{},\"tag\":\"axel-client-dns\"},{\"protocol\":\"blackhole\",\"settings\":{},\"tag\":\"block-quic-over-tcp-only\"},{\"protocol\":\"freedom\",\"tag\":\"direct\",\"streamSettings\":{\"network\":\"tcp\",\"sockopt\":{\"domainStrategy\":\"UseIP\"}}}],\"log\":{\"loglevel\":\"warning\"},\"remarks\":\"multi-vless-balanced 1\",\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"port\":\"443\",\"outboundTag\":\"block-quic-over-tcp-only\"},{\"type\":\"field\",\"inboundTag\":[\"socks\"],\"network\":\"tcp,udp\",\"port\":\"53\",\"outboundTag\":\"axel-client-dns\"},{\"type\":\"field\",\"domain\":[\"geosite:category-ir\",\"domain:ir\"],\"outboundTag\":\"direct\"},{\"type\":\"field\",\"ip\":[\"geoip:ir\"],\"outboundTag\":\"direct\"}],\"domainStrategy\":\"IPIfNonMatch\"}}",
       "regions": ""
      }
     ],
@@ -1364,93 +1379,85 @@
   }
  },
  "all_configs": [
-  "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.246.56:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP",
-  "vless://576e7234-470e-4fef-b094-6d1ddad49d35@aws49-1d3e.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Da6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo&security=tls&sni=aws49-1d3e.ir-learn.com&type=ws#United Kingdom 9546",
-  "vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws6.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws6.ir-learn.com&type=ws#Sweden VIP ZONE",
-  "vless://9015c509-fcfe-46b9-b417-cebac4a0273b@aws36-dec3.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&security=tls&sni=aws36-dec3.ir-learn.com&type=ws#United States 7392",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@35.182.139.32:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Canada A62",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@64.227.41.210:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-67",
-  "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.6:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.236.42:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Netherlands TC0",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@143.110.171.245:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-66",
-  "vless://83462587-b25b-4e4d-87a7-ee1448988a1e@23.21.78.224:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Drltll99a13k00m7bheqvv96kw69ce6jxp3vtjtsmb5aai8hjvle4bqz5h5jqm9t3&security=tls&sni=aws98-e05a.ir-learn.com&type=ws#United States 2671",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@18.195.210.241:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany A339",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@137.184.54.73:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-55",
   "vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Germany zula",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@18.171.117.200:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A974",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.143.198:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-22",
-  "vless://e3824a33-2418-46b2-9e0a-2bc5eb88029b@aws33-a931.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dv04oed9stq69wgms8ddlo4pd7zd9wtsfwfozm8k90vvu2xf1goi4li62m9ed2ezt&security=tls&sni=aws33-a931.ir-learn.com&type=ws#France 2974",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.188.141:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L353",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.80.152:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany TC-39",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.126.112:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States TC-48",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@44.250.91.146:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A58",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@18.168.13.62:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A62",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@13.60.144.49:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A282",
   "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#United Kingdom FT",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.116.142:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden L606",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.147.214:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L25",
-  "vless://d1fbb197-1139-4b28-90a5-bbf2c43f009c@s5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=s5.ir-learn.com&path=%2Fcpanel%2Fapi%2Flogs%2Fkey%3D9989541654152f1efsf56sefsef2sefse3f&security=tls&sni=s5.ir-learn.com&type=ws#Germany COCO",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.141:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#France L231",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@13.63.148.139:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A960",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.247.87:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L303",
-  "vless://40992c2a-513e-4837-9594-23411fd42afd@100.29.191.241:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#United States A172",
-  "vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws7.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws7.ir-learn.com&type=ws#Germany VIP ZONE",
-  "vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&security=tls&sni=aws59-8a46.ir-learn.com&type=ws#Ireland 7095",
-  "vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#France 998",
-  "vless://3485b061-a6ce-4e8a-b5ed-f272a69abc9e@13.43.127.179:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn&security=tls&sni=aws85-91fd.ir-learn.com&type=ws#United Kingdom 5234",
-  "vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.243.127:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Germany-VIP",
-  "vless://4847d6dd-5c7f-459a-8799-606da5851937@54.146.85.146:449?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2xb48uGmyibpXRC9-fRi5PoiSv3hyxqZLaaaC5xwgHU&security=reality&sid=40f3&sni=old.www.cloudflare.com&spx=%2Fd5483837b209b00&support-x25519mlkem768=true&type=tcp#xdrpanel81\r",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@35.92.235.209:441?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2Mp-UOamHDx637zcxG3hZ6trQ5pcruSngCvdpRUkdCc&security=reality&sid=968887e946&sni=old.www.cloudflare.com&spx=%2F37046fdfb7793c7&support-x25519mlkem768=true&type=tcp#bita74\r",
-  "vless://4847d6dd-5c7f-459a-8799-606da5851937@34.244.51.23:449?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=2xb48uGmyibpXRC9-fRi5PoiSv3hyxqZLaaaC5xwgHU&security=reality&sid=40f3&sni=old.www.cloudflare.com&spx=%2Fd5483837b209b00&support-x25519mlkem768=true&type=tcp#xdrpanel81\r",
-  "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@52.28.33.44:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85\r",
-  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@52.28.88.223:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@44.223.12.81:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-  "vless://0e46108b-fc68-4128-8487-ba2588935025@13.55.181.38:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44\r",
-  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@44.238.31.220:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
-  "vless://21e630e7-1947-4800-879e-0752e45a3249@16.171.110.10:448?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=o-7rr4bik71gI4JU4mct7KaFxqiZQtswn3lLuN3cyzs&security=reality&sid=96a7a9d2&sni=www.cloudflare.com&spx=%2F9c4a9bb6841b197&support-x25519mlkem768=true&type=tcp#azar64\r",
-  "vless://91098444-9012-4c17-8aa8-65cf2d407430@35.177.244.231:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@15.224.0.79:450?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gpHpQpxqDqoD2Psnm_XtY8ngmat9516UKZRfok21tWk&security=reality&sid=56eb2219f51153&sni=www.cloudflare.com&spx=%2Ff9ac0ae3488eccc&support-x25519mlkem768=true&type=tcp#sajide911",
-  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@16.52.82.248:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@51.20.93.29:446?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=wo2Q1uJEjDHzgavGpqjGL3kgY1WauEl-pl5JgEO-bw4&security=reality&sid=209c3e81761854&sni=old.www.cloudflare.com&spx=%2F2bfedffcd0444f5&support-x25519mlkem768=true&type=tcp#akbaradin99\r",
-  "vless://21e630e7-1947-4800-879e-0752e45a3249@16.52.233.64:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64\r",
-  "vless://21e630e7-1947-4800-879e-0752e45a3249@13.37.129.197:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-  "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@3.98.110.171:442?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zalo85\r",
-  "vless://0e46108b-fc68-4128-8487-ba2588935025@51.44.169.166:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.170.237.171:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
-  "vless://0e46108b-fc68-4128-8487-ba2588935025@56.228.134.19:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@18.184.208.82:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99\r",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@34.219.197.229:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
-  "vless://91098444-9012-4c17-8aa8-65cf2d407430@44.254.148.224:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
-  "vless://4847d6dd-5c7f-459a-8799-606da5851937@54.246.61.77:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81\r",
-  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.170.78.26:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r",
-  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.225.94.198:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
-  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.37.119.22:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
-  "vless://21e630e7-1947-4800-879e-0752e45a3249@63.180.121.228:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
-  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@3.65.205.51:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
-  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@13.37.134.107:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
-  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@3.10.47.131:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.115.142:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L180",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.196.17:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-77",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.59.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-16",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@3.235.14.204:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A859",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@54.187.16.62:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A410",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.104.143.16:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L501",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@16.170.6.90:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Sweden A66",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.153.246:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Australia TC-61",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.115.43:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Germany L16",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.192.231:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-26",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@134.209.89.161:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Netherlands TC-22",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@34.251.232.95:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Ireland A241",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@35.178.87.11:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A795",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@3.252.89.243:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#Ireland A386",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.251.206:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States L700",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@184.195.191.72:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United States A567",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@167.99.198.28:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom TC-64",
+  "vless://40992c2a-513e-4837-9594-23411fd42afd@13.41.95.91:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#United Kingdom A702",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.45.51.109:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88\r",
+  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.184.136.110:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74\r",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@15.223.188.44:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r",
+  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.135.96.101:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r",
+  "vless://4847d6dd-5c7f-459a-8799-606da5851937@13.53.99.34:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+  "vless://0e46108b-fc68-4128-8487-ba2588935025@35.87.113.246:447?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=1B-WJ45KY9SUrsqSUfyH7znYxw2q5Ez6ZByFhhYzFw4&security=reality&sid=c632bcc52891&sni=www.cloudflare.com&spx=%2F910afa9ce1da14e&support-x25519mlkem768=true&type=tcp#kobra44\r",
+  "vless://21e630e7-1947-4800-879e-0752e45a3249@56.228.105.216:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.24.69.46:440?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#changiz88",
+  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@18.119.213.112:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r",
+  "vless://4847d6dd-5c7f-459a-8799-606da5851937@3.129.42.19:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@15.237.214.41:444?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#diabla33",
+  "vless://0c6be0df-4b7a-4c14-ad81-1bed0963a2bd@54.154.106.47:450?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#sajide911",
+  "vless://91098444-9012-4c17-8aa8-65cf2d407430@13.55.181.38:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25\r",
+  "vless://4847d6dd-5c7f-459a-8799-606da5851937@18.133.231.142:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+  "vless://91098444-9012-4c17-8aa8-65cf2d407430@18.225.162.164:451?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#zohomoa25",
+  "vless://21e630e7-1947-4800-879e-0752e45a3249@3.235.11.47:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64",
+  "vless://4847d6dd-5c7f-459a-8799-606da5851937@18.201.58.4:449?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#xdrpanel81",
+  "vless://21e630e7-1947-4800-879e-0752e45a3249@13.239.196.150:448?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#azar64\r",
+  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@3.79.230.225:443?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=8zIvVIXVCFVX0NG4-LvLW5ZkWQOlbcN0Pl4CDWop_gM&security=reality&sid=33ee&sni=www.cloudflare.com&spx=%2Fe4fb966a75596c2&support-x25519mlkem768=true&type=tcp#nonor63\r",
+  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@63.177.242.182:446?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#akbaradin99",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@3.145.63.255:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r",
+  "vless://0e46108b-fc68-4128-8487-ba2588935025@35.95.60.140:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+  "vless://d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a@18.227.224.46:444?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=W8d5dOimZJLyNifUQKvY08m9qjLTxVcB5F9p_VQ8xzU&security=reality&sid=d2b004a2&sni=old.www.cloudflare.com&spx=%2F6ed037d8d5a152f&support-x25519mlkem768=true&type=tcp#diabla33\r",
+  "vless://0e46108b-fc68-4128-8487-ba2588935025@51.20.136.30:447?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#kobra44",
+  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@16.52.233.64:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63\r",
+  "vless://1a3704db-970f-4faf-8031-6d06ed3fe21e@16.148.14.146:446?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=wo2Q1uJEjDHzgavGpqjGL3kgY1WauEl-pl5JgEO-bw4&security=reality&sid=209c3e81761854&sni=old.www.cloudflare.com&spx=%2F2bfedffcd0444f5&support-x25519mlkem768=true&type=tcp#akbaradin99\r",
+  "vless://f665d56a-2bb3-4e99-8bf4-b0c5d2142888@54.242.231.111:443?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#nonor63",
+  "vless://531d7ef6-838c-4747-ae3a-fc4c502423b8@18.135.96.101:442?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=R2TBDV2T5Z4deUJCfr4o2qC1Kb6sZaPhRHp_3rai-QY&security=reality&sid=70cb70c57d409283&sni=old.www.cloudflare.com&spx=%2F54825f6fc395ff4&support-x25519mlkem768=true&type=tcp#zalo85\r",
+  "vless://cd1edec4-1fca-445d-b33c-4129bf0d743b@13.53.99.34:441?encryption=none&headerType=http&host=fast.com&path=%2F&security=none&type=tcp#bita74",
+  "vless://59906cb2-a61b-4cf3-b77b-5762ef61d2b0@51.44.216.114:440?encryption=none&fp=chrome&headerType=http&path=%2F&pbk=NH9fddPCAdGELTg-wnYl6QT2iNpA1yTdk5V9UMRVVCI&security=reality&sid=12626d0c7573&sni=www.cloudflare.com&spx=%2F305f54734fefb58&support-x25519mlkem768=true&type=tcp#changiz88\r",
   "vless://a223ebdb-2098-431a-96c3-38384188c93e@156.244.16.60:443?type=tcp&path=%2F&host=zula.ir&headerType=http&security=none#Germany%20PO",
-  "vless://9b2c1473-6f65-4da2-a40d-4a4477ba897a@tehrantimes.com:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=3b0103&spiderX=/8c0fcdef2942eba&encryption=none#SMART%20multi-vless-balanced%201"
+  "vless://9b2c1473-6f65-4da2-a40d-4a4477ba897a@tehrantimes.com:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=3b0103&spiderX=/8c0fcdef2942eba&encryption=none#SMART%20multi-vless-balanced%201",
+  "vless://d6c57f30-6772-4b88-acd0-1415d31ed4fa@miare.ir:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=53034333&spiderX=/fa98b7b6e27232a&encryption=none#SMART%20multi-vless-balanced%201",
+  "vless://92d03a60-3c75-4024-9819-f4ed5684590a@alef.ir:2006?type=tcp&security=reality&serverName=intel.com&fingerprint=chrome&publicKey=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&shortId=8e23b537aa&spiderX=/09fb6ef27e1b8cc&encryption=none#SMART%20multi-vless-balanced%201"
  ],
  "server_uuids": [
   "0c6be0df-4b7a-4c14-ad81-1bed0963a2bd",
   "0e46108b-fc68-4128-8487-ba2588935025",
   "1a3704db-970f-4faf-8031-6d06ed3fe21e",
   "21e630e7-1947-4800-879e-0752e45a3249",
-  "3485b061-a6ce-4e8a-b5ed-f272a69abc9e",
   "40992c2a-513e-4837-9594-23411fd42afd",
   "4847d6dd-5c7f-459a-8799-606da5851937",
   "531d7ef6-838c-4747-ae3a-fc4c502423b8",
-  "576e7234-470e-4fef-b094-6d1ddad49d35",
   "59906cb2-a61b-4cf3-b77b-5762ef61d2b0",
-  "83462587-b25b-4e4d-87a7-ee1448988a1e",
-  "8fc5c745-cc94-42f1-b162-9e8c58701ec7",
-  "9015c509-fcfe-46b9-b417-cebac4a0273b",
   "91098444-9012-4c17-8aa8-65cf2d407430",
+  "92d03a60-3c75-4024-9819-f4ed5684590a",
   "9b2c1473-6f65-4da2-a40d-4a4477ba897a",
   "a223ebdb-2098-431a-96c3-38384188c93e",
-  "cce7ed72-0d9a-47db-82ea-f25ee5ebbf58",
   "cd1edec4-1fca-445d-b33c-4129bf0d743b",
   "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
-  "d0b92962-b469-47df-845d-2488b7eea9b7",
-  "d1fbb197-1139-4b28-90a5-bbf2c43f009c",
   "d50de7a7-84a7-4b55-8e3b-e7e846f9ea1a",
   "d5c55b67-3495-40f2-986e-7cf756e6addf",
-  "e3824a33-2418-46b2-9e0a-2bc5eb88029b",
+  "d6c57f30-6772-4b88-acd0-1415d31ed4fa",
   "f665d56a-2bb3-4e99-8bf4-b0c5d2142888"
  ]
 }
